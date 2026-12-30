@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "source": "demo-fixture",
+  "collectedAt": "2026-12-28T15:00:00.000Z",
+  "deviceAlias": "LAB-PC-01",
+  "checks": [
+    {
+      "id": "os",
+      "label": "Operating system",
+      "status": "ok",
+      "summary": "Simulated Windows workstation",
+      "details": "Training fixture. No operating system was queried."
+    },
+    {
+      "id": "memory",
+      "label": "Available memory",
+      "status": "ok",
+      "summary": "Simulated: 6 GB available of 16 GB",
+      "details": "These numbers are fictional."
+    },
+    {
+      "id": "disk",
+      "label": "System-drive space",
+      "status": "warning",
+      "summary": "Simulated: 9 GB free (9 percent)",
+      "details": "Below the lab threshold of 15 percent. Investigate before proposing cleanup."
+    },
+    {
+      "id": "spooler",
+      "label": "Print Spooler",
+      "status": "ok",
+      "summary": "Simulated service state: Running",
+      "details": "No real service was inspected or restarted. This does not verify printing."
+    },
+    {
+      "id": "dns",
+      "label": "DNS lookup",
+      "status": "ok",
+      "summary": "Simulated: example.com resolved",
+      "details": "No network request was made for this fixture."
+    },
+    {
+      "id": "tcp",
+      "label": "TCP port 443",
+      "status": "ok",
+      "summary": "Simulated: connection succeeded",
+      "details": "A TCP connection would not by itself prove application health."
+    },
+    {
+      "id": "system-events",
+      "label": "Recent System events",
+      "status": "unavailable",
+      "summary": "Simulated: event metadata unavailable",
+      "details": "Practice documenting a missing source of evidence without treating it as a healthy result."
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+asset_tag,type,assigned_to,environment,status,notes
+LAB-PC-01,workstation,Fictional Support User,Training only,Planned,Replace with an alias for your own test computer after your Windows run
+LAB-PRN-01,printer,Unassigned,Training only,Not available,Do not claim a successful test print without a printer
