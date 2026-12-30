@@ -2,6 +2,10 @@
 
 Prepared 28 December 2026. These are implementation checks performed in the build environment, not claims that the learner completed the exercises or supported real customers.
 
+## GitHub Actions update - 29 December 2026
+
+[The first published workflow run](https://github.com/MohamedManssour/SupportDesk/actions/runs/52652669859) passed on both Ubuntu and Windows with Node.js 24. Both jobs installed dependencies and completed type checking, automated tests and the production build. The Windows log records 34 passed tests, zero failures and zero skips, including the diagnostic collector demo. This verifies the packaged workflow on hosted runners; it does not verify live Windows diagnostics or a user workstation.
+
 ## Environment
 
 - Linux build environment; Node.js 24.24.0, TypeScript 5.9.3 and Vite 8.4.6.
@@ -72,9 +76,8 @@ Browser automation used tooling in the build environment; it is not a bundled np
 
 ## Not yet verified
 
-- Live collection on Windows, Windows PowerShell 5.1 behavior, permission-restricted accounts, or different Windows versions. The script targets 5.1-compatible syntax, but only PowerShell 7.6.6 demo execution was tested here.
+- Live collection on Windows, permission-restricted accounts, or different Windows versions. The collector demo passed on a hosted Windows runner; live machine and network checks still need separate verification.
 - A real DNS/TCP failure on the learner's Windows network, actual disk/memory readings, event-log access or a test print.
-- A Windows CI run in the learner's GitHub repository. A workflow is supplied, but no such run is claimed.
 - Production security, load/scalability, multi-user isolation, disaster recovery or any public deployment.
 - Measured customer adoption, response-time reductions or business outcomes.
 

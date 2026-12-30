@@ -1,5 +1,7 @@
 # SupportDesk
 
+[![Checks](https://github.com/MohamedManssour/SupportDesk/actions/workflows/ci.yml/badge.svg)](https://github.com/MohamedManssour/SupportDesk/actions/workflows/ci.yml)
+
 A local help desk application for working through support requests, keeping troubleshooting notes and tracking equipment.
 
 The dashboard brings ticket workload and asset information into one place. Each request has an investigation worksheet so the symptom, checks, fix and retest stay with the ticket.
