@@ -62,6 +62,6 @@ This runs type checking, automated tests and a production build. The collector t
 
 ## Scope
 
-This is a personal learning project developed with AI assistance. It runs locally and has no sign-in, staff permissions or cloud integration. Equipment records are entered manually; the app does not discover devices. A saved retest records what the user reported, rather than independently confirming a repair. Use fictional data and keep it off the public internet.
+This is a personal learning project. It runs locally and has no sign-in, staff permissions or cloud integration. Equipment records are entered manually; the app does not discover devices. A saved retest records what the user reported, rather than independently confirming a repair. Use fictional data and keep it off the public internet.
 
 Version 0.3.0. See [changes](CHANGELOG.md) and [planned work](docs/ROADMAP.md).
